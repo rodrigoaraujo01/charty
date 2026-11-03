@@ -1,5 +1,5 @@
 /* ===========================
-   Charty 2.0 — styles-v2.css
+   Charty 2.0: styles-v2.css
    =========================== */
 
 /* --- CSS Custom Properties --- */
@@ -17,7 +17,7 @@
     --gradient-shortcuts: linear-gradient(135deg, #8B5CF6, #C026D3, #F266D2);
     --color-hero-bg: linear-gradient(135deg, #1182FD, #3EC6A3);
 
-    /* Semantic Colors — Light Mode */
+    /* Semantic Colors: Light Mode */
     --color-bg-primary: #FFFFFF;
     --color-bg-secondary: #F8F8FA;
     --color-bg-tertiary: #F0F0F5;

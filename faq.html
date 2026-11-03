@@ -140,7 +140,7 @@
 
                 <div class="faq-item" id="q-what-is-charty">
                     <h3>What is Charty?</h3>
-                    <p>Charty is an iOS app that allows you to create charts directly from Apple's Shortcuts app. It provides 28 powerful actions that let you create, style, and export beautiful charts entirely from your shortcuts.</p>
+                    <p>Charty is an iOS app that allows you to create charts directly from Apple's Shortcuts app. It provides 27 powerful actions that let you create, style, and export beautiful charts entirely from your shortcuts.</p>
                 </div>
 
                 <div class="faq-item" id="q-what-is-shortcuts">
@@ -177,7 +177,7 @@
                 <div class="faq-item" id="q-cost">
                     <h3>How much does Charty cost?</h3>
                     <p>Charty is free to download with 5 Shortcuts actions: <strong>New Chart</strong>, <strong>Add Series To Chart</strong>, <strong>Style Chart</strong>, <strong>Delete Chart</strong>, and <strong>Get Information From All Charts</strong>.</p>
-                    <p>To unlock all 28 actions and the full power of Charty, you can subscribe:</p>
+                    <p>To unlock all 27 actions and the full power of Charty, you can subscribe:</p>
                     <ul>
                         <li><strong>Monthly:</strong> $1.99/month</li>
                         <li><strong>Yearly:</strong> $9.99/year (save 58%)</li>
@@ -193,7 +193,7 @@
                 <div class="faq-item" id="q-legacy">
                     <h3>I bought Charty Premium before. Do I need to subscribe?</h3>
                     <p>If you purchased the original $4.99 Charty Premium unlock, you have lifetime access to everything in Charty 2.0. You don't need to subscribe.</p>
-                    <p>Features added after 2.0, such as the Lock Screen widgets and chart analysis in 2.1, require a subscription — but everything available in Charty 2.0 remains yours forever.</p>
+                    <p>Features added after 2.0, such as the Lock Screen widgets and chart analysis in 2.1, require a subscription, but everything available in Charty 2.0 remains yours forever.</p>
                 </div>
 
                 <div class="faq-item" id="q-chart-types">
@@ -239,7 +239,7 @@
 
                 <div class="faq-item" id="q-actions">
                     <h3>What actions does Charty add to Shortcuts?</h3>
-                    <p>Charty adds 28 actions to Shortcuts:</p>
+                    <p>Charty adds 27 actions to Shortcuts:</p>
                     <div class="faq-table-wrapper">
                         <table class="faq-table">
                             <thead>
@@ -346,11 +346,6 @@
                                     <td><span class="badge-premium">Premium</span></td>
                                 </tr>
                                 <tr>
-                                    <td>Apply Quick Style</td>
-                                    <td>Applies a quick style to the selected chart and series</td>
-                                    <td><span class="badge-premium">Premium</span></td>
-                                </tr>
-                                <tr>
                                     <td>Highlight Series</td>
                                     <td>Highlights specific series with custom color and alpha</td>
                                     <td><span class="badge-premium">Premium</span></td>
@@ -431,7 +426,7 @@
 
                 <div class="faq-item" id="q-export-action">
                     <h3>How do I use the Export Chart As Image action?</h3>
-                    <p>Add the <strong>Export Chart As Image</strong> action to your shortcut and provide the ID of the chart you want to export. You can then configure the export parameters directly in the action &mdash; set the width, height, appearance mode, and optionally enable rounded corners, a border, or a transparent background.</p>
+                    <p>Add the <strong>Export Chart As Image</strong> action to your shortcut and provide the ID of the chart you want to export. You can then configure the export parameters directly in the action: set the width, height, appearance mode, and optionally enable rounded corners, a border, or a transparent background.</p>
                     <p>The action outputs an image that you can save, share, or display using Shortcuts' <strong>Quick Look</strong> action.</p>
                 </div>
             </div>
@@ -471,7 +466,7 @@
                 <div class="faq-item" id="q-csv">
                     <h3>Does Charty support CSV files?</h3>
                     <p>Yes! Charty's premium <strong>Add Series From CSV</strong> action has full support for CSV files. You can select which columns should be used as X values and which as Y values, and configure custom separators and decimal symbols for international formats.</p>
-                    <!-- TODO: Example shortcut — "CSV Import": Demonstrates Add Series From CSV with a sample CSV file, selecting columns for X and Y values -->
+                    <!-- TODO: Example shortcut: "CSV Import": Demonstrates Add Series From CSV with a sample CSV file, selecting columns for X and Y values -->
                 </div>
             </div>
 
@@ -498,13 +493,13 @@
                     <h3>What line interpolation styles are available?</h3>
                     <p>Charty supports 7 interpolation options for line and area series:</p>
                     <ul>
-                        <li><strong>Linear</strong> &mdash; straight lines between points</li>
-                        <li><strong>Monotone</strong> &mdash; smooth curves that preserve monotonicity</li>
-                        <li><strong>Cardinal</strong> &mdash; smooth cardinal spline curves</li>
-                        <li><strong>Catmull-Rom</strong> &mdash; smooth Catmull-Rom spline curves</li>
-                        <li><strong>Step Start</strong> &mdash; step function that changes at the start of each interval</li>
-                        <li><strong>Step Center</strong> &mdash; step function that changes at the midpoint</li>
-                        <li><strong>Step End</strong> &mdash; step function that changes at the end of each interval</li>
+                        <li><strong>Linear</strong>: straight lines between points</li>
+                        <li><strong>Monotone</strong>: smooth curves that preserve monotonicity</li>
+                        <li><strong>Cardinal</strong>: smooth cardinal spline curves</li>
+                        <li><strong>Catmull-Rom</strong>: smooth Catmull-Rom spline curves</li>
+                        <li><strong>Step Start</strong>: step function that changes at the start of each interval</li>
+                        <li><strong>Step Center</strong>: step function that changes at the midpoint</li>
+                        <li><strong>Step End</strong>: step function that changes at the end of each interval</li>
                     </ul>
                     <p>You can set the interpolation using the <strong>Style Line Series</strong> or <strong>Style Area Series</strong> actions.</p>
                 </div>
@@ -513,9 +508,9 @@
                     <h3>Can I stack series?</h3>
                     <p>Yes! Charty supports multiple stacking modes for bar and area series:</p>
                     <ul>
-                        <li><strong>Standard</strong> &mdash; series values are stacked on top of each other</li>
-                        <li><strong>Unstacked</strong> &mdash; series are displayed side by side (default)</li>
-                        <li><strong>Normalized</strong> &mdash; series are stacked and scaled to 100%, showing proportions</li>
+                        <li><strong>Standard</strong>: series values are stacked on top of each other</li>
+                        <li><strong>Unstacked</strong>: series are displayed side by side (default)</li>
+                        <li><strong>Normalized</strong>: series are stacked and scaled to 100%, showing proportions</li>
                     </ul>
                     <p>You can set the stacking mode using the <strong>Style Chart</strong> action.</p>
                 </div>
@@ -529,10 +524,10 @@
                     <h3>What widgets are available?</h3>
                     <p>Charty offers 4 widget types for your Home Screen:</p>
                     <ul>
-                        <li><strong>Chart Widget</strong> &mdash; displays a full chart (bar, line, scatter, or area)</li>
-                        <li><strong>Ring Widget</strong> &mdash; shows a ring gauge for tracking progress toward a goal</li>
-                        <li><strong>Data Widget</strong> &mdash; displays a numeric value</li>
-                        <li><strong>Chart + Data Widget</strong> &mdash; combines a chart with a numeric data display</li>
+                        <li><strong>Chart Widget</strong>: displays a full chart (bar, line, scatter, or area)</li>
+                        <li><strong>Ring Widget</strong>: shows a ring gauge for tracking progress toward a goal</li>
+                        <li><strong>Data Widget</strong>: displays a numeric value</li>
+                        <li><strong>Chart + Data Widget</strong>: combines a chart with a numeric data display</li>
                     </ul>
                 </div>
 
@@ -540,9 +535,9 @@
                     <h3>Does Charty support Lock Screen widgets?</h3>
                     <p>Yes. Charty 2.1 adds three Lock Screen widgets:</p>
                     <ul>
-                        <li><strong>Ring or Pie chart</strong> &mdash; a circular widget for a ring or pie chart</li>
-                        <li><strong>Numeric chart</strong> &mdash; a rectangular widget for a numeric chart</li>
-                        <li><strong>Ring values</strong> &mdash; a rectangular widget that lists a ring chart's series</li>
+                        <li><strong>Ring or Pie chart</strong>: a circular widget for a ring or pie chart</li>
+                        <li><strong>Numeric chart</strong>: a rectangular widget for a numeric chart</li>
+                        <li><strong>Ring values</strong>: a rectangular widget that lists a ring chart's series</li>
                     </ul>
                     <p>To add one, touch and hold the Lock Screen, tap Customize, choose Lock Screen, tap the widget row, then choose Charty. Lock Screen widgets require a Charty Premium subscription.</p>
                 </div>

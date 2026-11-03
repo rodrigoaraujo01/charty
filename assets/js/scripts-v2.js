@@ -1,4 +1,4 @@
-// Charty 2.0 — scripts-v2.js
+// Charty 2.0: scripts-v2.js
 
 (function () {
     'use strict';

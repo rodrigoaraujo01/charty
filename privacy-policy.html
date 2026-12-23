@@ -81,7 +81,20 @@
 
             <div class="faq-item">
                 <h3>Data Storage</h3>
-                <p>Your charts and the data you give Charty are never collected or shared. All data provided to Charty is stored locally on your device using Apple's CoreData framework. In order to keep data in sync between your devices, this app uses Apple's CloudKit container (iCloud). Your charts and data never leave Apple's ecosystem and are never accessible to the developer or any third party.</p>
+                <p>Your charts and the data you give Charty are never collected or shared. All data provided to Charty is stored locally on your device using Apple's CoreData framework. In order to keep data in sync between your devices, this app uses Apple's CloudKit container (iCloud). Values read from Apple Health are not synced; see Apple Health below. Your charts and data never leave Apple's ecosystem and are never accessible to the developer or any third party.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Apple Health</h3>
+                <p>From version 2.2, Charty can make charts from the Health app. This is optional and only happens if you allow it.</p>
+                <ul>
+                    <li><strong>What Charty reads:</strong> only the types you allow, among steps, walking and running distance, active energy, exercise minutes, resting heart rate, heart rate variability, weight and VO₂ max. Charty never writes to Health.</li>
+                    <li><strong>What it's used for:</strong> drawing your charts and widgets, suggesting goals, and analyzing a chart when you ask. It is never used for advertising, and we never sell it or share it.</li>
+                    <li><strong>Where it stays:</strong> the values Charty reads from Health are kept only on your device. They are left out of iCloud sync and of backups, and we never receive them. A chart's settings do sync through iCloud, such as its title, type of data, period and goal. Charty may suggest a goal rounded from your recent history, which you can change.</li>
+                    <li><strong>Analyze Chart:</strong> Health charts are analyzed by Apple Intelligence on your device.</li>
+                    <li><strong>Shortcuts and sharing:</strong> charts you make by sending data from Shortcuts, Health data included, are saved and synced through iCloud like any other chart. Images you export, and values you take out with a shortcut, go where you send them.</li>
+                    <li><strong>Your control:</strong> change what Charty can read in the Health app. Turning off Use Health Data in Charty's Settings deletes the values read from Health from Charty on that device.</li>
+                </ul>
             </div>
 
             <div class="faq-item">
@@ -116,6 +129,7 @@
                 <h3>Changes to This Policy</h3>
                 <ul>
                     <li><strong>2026-12-22</strong> Anonymous usage counts: added the first widget, the kind of first Health chart, and the first steps after an update, starting with Charty 2.2.</li>
+                    <li><strong>2026-12-22</strong> Added the Apple Health section, for the charts Charty 2.2 makes from the Health app.</li>
                     <li><strong>2026-12-13</strong> Added anonymous usage counts, starting with Charty 2.1.2.</li>
                     <li><strong>2026-11-03</strong> Updated the monthly subscription price.</li>
                     <li><strong>2026-05-13</strong> Updated for Charty 2.0: added subscription and payment details, clarified data storage and analytics practices.</li>
